@@ -33,7 +33,8 @@
    npm run start
 
 
-   Binary Search Tree (BST) Interactive Interface
+2.   Binary Search Tree (BST) Interactive Interface
+
    ```
     1: Insert value into BST
     2: Find value in BST
